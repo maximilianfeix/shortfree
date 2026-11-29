@@ -223,6 +223,7 @@ e-0.cc
 e-1.cc
 e-5.cc
 e-8.cc
+e-r.cc
 e0i.cc
 e0o.cc
 e0p.cc
@@ -375,6 +376,7 @@ w-1.cc
 w-5.cc
 w-7.cc
 w-8.cc
+w-v.cc
 w0i.cc
 w1o.cc
 x-6.cc

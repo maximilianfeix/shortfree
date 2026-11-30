@@ -15259,7 +15259,6 @@ e2u.to
 e2v.to
 e2w.to
 e2x.to
-e2y.to
 e2z.to
 e30.to
 e31.to
@@ -15716,7 +15715,6 @@ eii.to
 eij.to
 eio.to
 eir.to
-eis.to
 eiu.to
 eiv.to
 eiw.to
@@ -17652,6 +17650,7 @@ gy9.to
 gya.to
 gye.to
 gyi.to
+gyo.to
 gz0.to
 gz1.to
 gz2.to
@@ -19891,7 +19890,6 @@ jd3.to
 jd4.to
 jd5.to
 jd6.to
-jd7.to
 jd8.to
 jd9.to
 jda.to
@@ -24738,6 +24736,7 @@ pi7.to
 pi8.to
 pi9.to
 pih.to
+pii.to
 pij.to
 piw.to
 piy.to

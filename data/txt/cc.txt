@@ -28,7 +28,6 @@ xu.cc
 0-t.cc
 0-v.cc
 0iw.cc
-0sd.cc
 0sg.cc
 0sj.cc
 0sl.cc
@@ -54,7 +53,6 @@ xu.cc
 0yj.cc
 0yr.cc
 0yv.cc
-0z4.cc
 0z5.cc
 0zg.cc
 1-5.cc
@@ -333,6 +331,7 @@ o9v.cc
 od0.cc
 og9.cc
 oie.cc
+oif.cc
 oq0.cc
 oq6.cc
 p-7.cc

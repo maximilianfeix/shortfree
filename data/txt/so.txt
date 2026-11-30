@@ -22270,6 +22270,7 @@ hik.so
 hin.so
 hio.so
 hiq.so
+hir.so
 hiv.so
 hiw.so
 hiy.so
@@ -29535,6 +29536,7 @@ nen.so
 nep.so
 neq.so
 ner.so
+nes.so
 ney.so
 nez.so
 nf0.so
@@ -35668,6 +35670,7 @@ sf7.so
 sf8.so
 sf9.so
 sfa.so
+sfb.so
 sfd.so
 sfe.so
 sff.so

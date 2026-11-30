@@ -431,6 +431,7 @@ ye.net
 1l9.net
 1lv.net
 1m0.net
+1mr.net
 1n6.net
 1o6.net
 1o9.net
@@ -1970,7 +1971,6 @@ ye.net
 8jq.net
 8jz.net
 8k1.net
-8k6.net
 8kd.net
 8kn.net
 8kq.net
@@ -2103,6 +2103,7 @@ ye.net
 8xq.net
 8xr.net
 8xu.net
+8xv.net
 8xz.net
 8y4.net
 8y5.net
@@ -3028,7 +3029,6 @@ k6z.net
 k7e.net
 k7f.net
 k7o.net
-k7r.net
 k7v.net
 k8q.net
 k9l.net
@@ -3188,7 +3188,6 @@ m7y.net
 m8h.net
 m8l.net
 m8q.net
-m8t.net
 m8u.net
 m8x.net
 m8z.net
@@ -4180,7 +4179,6 @@ x9t.net
 x9u.net
 x9z.net
 xb9.net
-xc7.net
 xc9.net
 xg2.net
 xg5.net

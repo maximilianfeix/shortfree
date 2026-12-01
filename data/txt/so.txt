@@ -16351,7 +16351,6 @@ cok.so
 col.so
 cop.so
 coq.so
-cor.so
 cot.so
 cou.so
 cov.so
@@ -25941,6 +25940,7 @@ kgo.so
 kgp.so
 kgq.so
 kgr.so
+kgs.so
 kgt.so
 kgu.so
 kgv.so
@@ -36896,6 +36896,7 @@ thp.so
 thq.so
 thr.so
 tht.so
+thu.so
 thv.so
 thw.so
 thy.so
@@ -39282,7 +39283,6 @@ ve8.so
 ve9.so
 vea.so
 veb.so
-vee.so
 vef.so
 veh.so
 vei.so

@@ -393,7 +393,6 @@ ye.net
 1ew.net
 1f4.net
 1f5.net
-1f6.net
 1f7.net
 1fo.net
 1fp.net
@@ -750,7 +749,6 @@ ye.net
 3lg.net
 3lr.net
 3lt.net
-3lz.net
 3m0.net
 3m9.net
 3mv.net
@@ -1082,6 +1080,7 @@ ye.net
 57l.net
 57o.net
 59o.net
+59u.net
 5a3.net
 5a4.net
 5a6.net
@@ -1751,6 +1750,7 @@ ye.net
 7m3.net
 7m5.net
 7mq.net
+7n1.net
 7n4.net
 7n6.net
 7nd.net
@@ -2042,6 +2042,7 @@ ye.net
 8r4.net
 8rg.net
 8ri.net
+8rl.net
 8rn.net
 8rq.net
 8rv.net
@@ -3771,7 +3772,6 @@ t0v.net
 t0w.net
 t1z.net
 t2h.net
-t2k.net
 t3j.net
 t3w.net
 t4j.net
@@ -3862,9 +3862,9 @@ u3z.net
 u40.net
 u4c.net
 u4j.net
-u4n.net
 u4q.net
 u56.net
+u59.net
 u5g.net
 u5h.net
 u5l.net
@@ -4136,7 +4136,6 @@ x2j.net
 x2l.net
 x2w.net
 x3v.net
-x4c.net
 x4f.net
 x4h.net
 x4p.net
@@ -4187,7 +4186,6 @@ xg2.net
 xg5.net
 xh0.net
 xi4.net
-xi7.net
 xk0.net
 xk4.net
 xl6.net
@@ -4290,6 +4288,7 @@ y8w.net
 y8z.net
 y97.net
 y9b.net
+y9c.net
 y9e.net
 y9h.net
 y9j.net

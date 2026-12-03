@@ -25872,7 +25872,6 @@ keg.so
 keh.so
 kei.so
 kej.so
-kek.so
 kem.so
 kep.so
 keq.so
@@ -33154,7 +33153,6 @@ qe9.so
 qea.so
 qeb.so
 qec.so
-qed.so
 qee.so
 qef.so
 qeg.so

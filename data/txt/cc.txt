@@ -375,7 +375,6 @@ w-1.cc
 w-5.cc
 w-7.cc
 w-8.cc
-w-v.cc
 w0i.cc
 w1o.cc
 x-6.cc

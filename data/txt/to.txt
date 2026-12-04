@@ -12233,6 +12233,7 @@ a2l.to
 a2m.to
 a2n.to
 a2o.to
+a2p.to
 a2q.to
 a2r.to
 a2s.to
@@ -14596,7 +14597,6 @@ d4p.to
 d4q.to
 d4r.to
 d4u.to
-d4v.to
 d4x.to
 d4z.to
 d50.to
@@ -14951,7 +14951,6 @@ dn4.to
 dn5.to
 dn6.to
 dn7.to
-dn8.to
 dn9.to
 dni.to
 dno.to
@@ -17369,6 +17368,7 @@ geh.to
 gej.to
 geq.to
 ger.to
+get.to
 geu.to
 gev.to
 gew.to
@@ -18268,6 +18268,7 @@ ho8.to
 ho9.to
 hoj.to
 hok.to
+hop.to
 hoz.to
 hp0.to
 hp1.to
@@ -20707,6 +20708,7 @@ kd6.to
 kd7.to
 kd8.to
 kd9.to
+kde.to
 kdi.to
 kdm.to
 kdu.to
@@ -21752,6 +21754,7 @@ lxa.to
 lxe.to
 lxi.to
 lxo.to
+lxs.to
 lxu.to
 lxv.to
 ly0.to
@@ -26501,6 +26504,7 @@ rud.to
 ruh.to
 ruj.to
 ruk.to
+run.to
 ruq.to
 ruv.to
 ruw.to
@@ -28747,7 +28751,6 @@ un6.to
 un7.to
 un8.to
 un9.to
-und.to
 ung.to
 unh.to
 unj.to
@@ -30119,6 +30122,7 @@ vyi.to
 vyj.to
 vyk.to
 vym.to
+vyn.to
 vyp.to
 vyq.to
 vyr.to
@@ -33040,6 +33044,7 @@ zad.to
 zae.to
 zaf.to
 zaj.to
+zap.to
 zau.to
 zaw.to
 zb0.to
@@ -33162,6 +33167,7 @@ zie.to
 zif.to
 zih.to
 zij.to
+zip.to
 ziu.to
 ziv.to
 ziw.to

@@ -57,7 +57,6 @@ xu.cc
 0zg.cc
 1-5.cc
 1-7.cc
-1-9.cc
 1-b.cc
 1-f.cc
 1-j.cc

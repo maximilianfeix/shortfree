@@ -16062,6 +16062,7 @@ cf6.so
 cf7.so
 cf8.so
 cf9.so
+cfa.so
 cfb.so
 cfc.so
 cfe.so
@@ -32295,7 +32296,6 @@ pq8.so
 pq9.so
 pqa.so
 pqb.so
-pqc.so
 pqd.so
 pqe.so
 pqf.so
@@ -40682,7 +40682,6 @@ wiv.so
 wiw.so
 wix.so
 wiy.so
-wiz.so
 wj0.so
 wj1.so
 wj3.so

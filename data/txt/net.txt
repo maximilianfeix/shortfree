@@ -46,7 +46,6 @@ ye.net
 05g.net
 05k.net
 05m.net
-05q.net
 05s.net
 05t.net
 05u.net
@@ -853,6 +852,7 @@ ye.net
 43o.net
 43q.net
 46c.net
+46e.net
 46f.net
 46h.net
 46j.net
@@ -1857,6 +1857,7 @@ ye.net
 82o.net
 83o.net
 83v.net
+84c.net
 84h.net
 84i.net
 84j.net
@@ -2535,6 +2536,7 @@ d6h.net
 d6j.net
 d6l.net
 d6s.net
+d7g.net
 d7o.net
 d7y.net
 d83.net
@@ -2885,6 +2887,7 @@ ig7.net
 ih9.net
 ij0.net
 ij9.net
+ik5.net
 iq9.net
 is5.net
 iu0.net
@@ -3005,6 +3008,7 @@ k7e.net
 k7f.net
 k7o.net
 k7v.net
+k87.net
 k8q.net
 k9l.net
 k9q.net
@@ -3015,6 +3019,7 @@ kc0.net
 kc2.net
 kd4.net
 kh0.net
+ki3.net
 kn2.net
 kn7.net
 ko5.net
@@ -3102,6 +3107,7 @@ l9v.net
 l9w.net
 l9z.net
 la0.net
+lb0.net
 lb4.net
 lb7.net
 ld0.net
@@ -3126,6 +3132,7 @@ lq6.net
 lq7.net
 lq8.net
 lq9.net
+lr0.net
 lr5.net
 lr7.net
 ls7.net
@@ -3133,10 +3140,7 @@ lw4.net
 lw5.net
 lw7.net
 lx5.net
-ly2.net
 ly4.net
-ly7.net
-ly9.net
 lz6.net
 lz9.net
 m06.net
@@ -3456,6 +3460,7 @@ pu0.net
 pu3.net
 pu8.net
 pw9.net
+pz0.net
 pz3.net
 pz4.net
 pz9.net
@@ -4266,7 +4271,6 @@ y9v.net
 y9w.net
 y9z.net
 ya9.net
-yb7.net
 yd7.net
 yf1.net
 yf4.net

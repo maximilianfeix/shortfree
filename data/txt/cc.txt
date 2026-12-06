@@ -27,7 +27,6 @@ xu.cc
 0-r.cc
 0-t.cc
 0-v.cc
-0iw.cc
 0sg.cc
 0sj.cc
 0sl.cc
@@ -139,7 +138,6 @@ xu.cc
 5-r.cc
 5-t.cc
 5-w.cc
-5-x.cc
 5o1.cc
 5o3.cc
 5q0.cc
@@ -268,7 +266,6 @@ l7o.cc
 l8o.cc
 lc0.cc
 lj0.cc
-lr0.cc
 m-5.cc
 m-6.cc
 m-8.cc

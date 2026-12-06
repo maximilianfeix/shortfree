@@ -22479,7 +22479,6 @@ gon.fm
 goo.fm
 goq.fm
 gor.fm
-gos.fm
 got.fm
 gou.fm
 gow.fm
@@ -32843,6 +32842,7 @@ oxu.fm
 oxv.fm
 oxw.fm
 oxx.fm
+oxy.fm
 oxz.fm
 oy0.fm
 oy1.fm
@@ -38287,6 +38287,7 @@ tar.fm
 tau.fm
 tav.fm
 taw.fm
+tay.fm
 taz.fm
 tb0.fm
 tb1.fm
@@ -45128,7 +45129,6 @@ yod.fm
 yoe.fm
 yof.fm
 yog.fm
-yoh.fm
 yoi.fm
 yoj.fm
 yok.fm

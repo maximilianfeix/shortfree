@@ -461,7 +461,6 @@ dn.inc
 do.inc
 dp.inc
 dq.inc
-ds.inc
 du.inc
 dv.inc
 dw.inc
@@ -611,7 +610,6 @@ is.inc
 iu.inc
 iv.inc
 iw.inc
-ix.inc
 iy.inc
 iz.inc
 j0.inc
@@ -22710,6 +22708,7 @@ gek.inc
 gel.inc
 gem.inc
 gen.inc
+geo.inc
 gep.inc
 geq.inc
 ger.inc

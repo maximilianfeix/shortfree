@@ -36882,7 +36882,6 @@ tha.so
 thb.so
 thd.so
 thf.so
-thg.so
 thh.so
 thi.so
 thj.so

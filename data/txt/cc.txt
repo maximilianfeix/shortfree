@@ -26,7 +26,6 @@ xu.cc
 0-q.cc
 0-r.cc
 0-t.cc
-0-v.cc
 0sg.cc
 0sj.cc
 0sl.cc

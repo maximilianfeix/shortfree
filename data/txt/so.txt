@@ -21204,7 +21204,6 @@ gnb.so
 gnd.so
 gne.so
 gnf.so
-gng.so
 gnh.so
 gni.so
 gnk.so
@@ -21427,7 +21426,6 @@ gug.so
 guh.so
 guj.so
 gul.so
-gup.so
 guq.so
 gur.so
 guu.so
@@ -31009,7 +31007,6 @@ omo.so
 omp.so
 omq.so
 omr.so
-oms.so
 omt.so
 omv.so
 omx.so

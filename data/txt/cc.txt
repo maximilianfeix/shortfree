@@ -102,7 +102,6 @@ xu.cc
 3-w.cc
 3-y.cc
 3i0.cc
-3jo.cc
 3s0.cc
 4-0.cc
 4-3.cc
@@ -140,7 +139,6 @@ xu.cc
 5o1.cc
 5o3.cc
 5q0.cc
-5y0.cc
 6-3.cc
 6-e.cc
 6-f.cc
@@ -156,7 +154,6 @@ xu.cc
 6-w.cc
 6-y.cc
 6-z.cc
-6jo.cc
 6o1.cc
 6o4.cc
 6o7.cc
@@ -221,6 +218,7 @@ e-r.cc
 e0i.cc
 e0o.cc
 e0p.cc
+e1g.cc
 e1o.cc
 e4o.cc
 f-7.cc

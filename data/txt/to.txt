@@ -15446,7 +15446,6 @@ e84.to
 e85.to
 e86.to
 e87.to
-e88.to
 e89.to
 e8a.to
 e8b.to
@@ -16715,6 +16714,7 @@ fn6.to
 fn7.to
 fn8.to
 fn9.to
+fne.to
 fni.to
 fno.to
 fnu.to
@@ -23194,7 +23194,6 @@ nx8.to
 nx9.to
 nxi.to
 nxu.to
-nxv.to
 ny0.to
 ny1.to
 ny2.to
@@ -25496,6 +25495,7 @@ qf8.to
 qf9.to
 qfa.to
 qfe.to
+qfi.to
 qfo.to
 qfu.to
 qfv.to
@@ -26786,7 +26786,6 @@ s51.to
 s52.to
 s53.to
 s54.to
-s55.to
 s56.to
 s57.to
 s58.to
@@ -33163,7 +33162,6 @@ zie.to
 zif.to
 zih.to
 zij.to
-zip.to
 ziu.to
 ziv.to
 ziw.to

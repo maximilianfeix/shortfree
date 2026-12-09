@@ -220,7 +220,6 @@ e0o.cc
 e0p.cc
 e1g.cc
 e1o.cc
-e4o.cc
 f-7.cc
 f0c.cc
 f0z.cc
@@ -245,6 +244,7 @@ i-9.cc
 i1z.cc
 j-0.cc
 j-8.cc
+j-z.cc
 j0a.cc
 j0c.cc
 j0g.cc
@@ -274,7 +274,6 @@ n-0.cc
 n-7.cc
 n-y.cc
 n0l.cc
-o-l.cc
 o0t.cc
 o1d.cc
 o1f.cc
@@ -313,12 +312,10 @@ o7h.cc
 o7r.cc
 o7w.cc
 o8d.cc
-o8h.cc
 o8l.cc
 o8q.cc
 o8r.cc
 o9f.cc
-o9h.cc
 o9l.cc
 o9v.cc
 od0.cc
@@ -346,7 +343,6 @@ r0j.cc
 r0v.cc
 r5o.cc
 rn0.cc
-rq0.cc
 s-0.cc
 s-4.cc
 s-5.cc

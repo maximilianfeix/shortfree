@@ -28634,7 +28634,6 @@ mo9.so
 moc.so
 moi.so
 mok.so
-mol.so
 mop.so
 mov.so
 moy.so
@@ -35912,7 +35911,6 @@ snt.so
 snu.so
 snv.so
 snw.so
-snx.so
 sny.so
 snz.so
 so0.so

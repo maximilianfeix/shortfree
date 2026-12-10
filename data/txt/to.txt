@@ -13367,6 +13367,7 @@ bd5.to
 bd6.to
 bd7.to
 bd8.to
+bde.to
 bdi.to
 bdn.to
 bdu.to
@@ -20081,7 +20082,6 @@ jov.to
 jox.to
 jp0.to
 jp1.to
-jp2.to
 jp3.to
 jp4.to
 jp5.to

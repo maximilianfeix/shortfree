@@ -13974,7 +13974,6 @@ ano.so
 anp.so
 anq.so
 anr.so
-ans.so
 anu.so
 anv.so
 anw.so
@@ -34439,6 +34438,7 @@ ree.so
 reh.so
 rej.so
 rek.so
+rem.so
 req.so
 rer.so
 reu.so
@@ -39606,7 +39606,6 @@ voh.so
 voi.so
 voj.so
 vok.so
-vol.so
 vom.so
 von.so
 voo.so

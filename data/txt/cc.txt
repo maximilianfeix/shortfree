@@ -26,8 +26,6 @@ xu.cc
 0-q.cc
 0-r.cc
 0-t.cc
-0af.cc
-0z5.cc
 1-5.cc
 1-7.cc
 1-b.cc
@@ -156,7 +154,6 @@ a-7.cc
 b-5.cc
 b-6.cc
 b-7.cc
-c0o.cc
 d-5.cc
 d-8.cc
 e-0.cc
@@ -179,7 +176,6 @@ i-7.cc
 i-9.cc
 j-0.cc
 j-8.cc
-j-z.cc
 j0g.cc
 j6o.cc
 k-4.cc
@@ -210,18 +206,17 @@ q-4.cc
 q-7.cc
 q-8.cc
 r-6.cc
-r0j.cc
 r5o.cc
 s-0.cc
 s-4.cc
 s-5.cc
 s-8.cc
 s-f.cc
-s0j.cc
 t-d.cc
 u-3.cc
 u-7.cc
 u-9.cc
+uoj.cc
 v-2.cc
 v-5.cc
 v-6.cc

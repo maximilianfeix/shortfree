@@ -167,7 +167,6 @@ g-3.cc
 h-6.cc
 h-8.cc
 h-9.cc
-h-w.cc
 h-y.cc
 i-0.cc
 i-3.cc
@@ -216,7 +215,6 @@ t-d.cc
 u-3.cc
 u-7.cc
 u-9.cc
-uoj.cc
 v-2.cc
 v-5.cc
 v-6.cc

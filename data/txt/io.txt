@@ -2923,7 +2923,6 @@
 36u.io
 36v.io
 36w.io
-36y.io
 36z.io
 37a.io
 37d.io
@@ -10610,6 +10609,7 @@ bz5.io
 bz6.io
 bz7.io
 bz8.io
+bzo.io
 c-0.io
 c-2.io
 c-3.io
@@ -11882,7 +11882,6 @@ fc6.io
 fc7.io
 fc8.io
 fc9.io
-fcy.io
 fd0.io
 fd2.io
 fd3.io
@@ -12364,7 +12363,6 @@ gj7.io
 gj8.io
 gj9.io
 gjo.io
-gjx.io
 gk0.io
 gk1.io
 gk2.io
@@ -12809,7 +12807,6 @@ hq5.io
 hq6.io
 hq7.io
 hq9.io
-hqx.io
 hr0.io
 hr5.io
 hr6.io
@@ -12970,7 +12967,6 @@ i4l.io
 i4m.io
 i4o.io
 i4q.io
-i4v.io
 i4x.io
 i4z.io
 i50.io
@@ -13192,7 +13188,6 @@ ink.io
 iq0.io
 iq6.io
 iq7.io
-iqh.io
 ir1.io
 ir3.io
 ir6.io
@@ -13644,6 +13639,7 @@ jl2.io
 jl5.io
 jl8.io
 jl9.io
+jlo.io
 jm1.io
 jm4.io
 jm5.io
@@ -13878,7 +13874,6 @@ k5g.io
 k5h.io
 k5i.io
 k5j.io
-k5k.io
 k5l.io
 k5m.io
 k5o.io
@@ -14150,6 +14145,7 @@ ky6.io
 ky7.io
 kz0.io
 kz1.io
+kz2.io
 kz3.io
 kz4.io
 kz5.io
@@ -16188,7 +16184,6 @@ q1z.io
 q20.io
 q21.io
 q26.io
-q28.io
 q29.io
 q2f.io
 q2g.io
@@ -19414,7 +19409,6 @@ xn4.io
 xn6.io
 xn7.io
 xn9.io
-xo2.io
 xo3.io
 xo6.io
 xp0.io
@@ -20549,7 +20543,6 @@ zu7.io
 zu8.io
 zu9.io
 zv0.io
-zv1.io
 zv2.io
 zv3.io
 zv4.io

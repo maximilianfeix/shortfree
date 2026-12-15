@@ -12818,6 +12818,7 @@ at6.to
 at7.to
 at8.to
 at9.to
+atd.to
 atf.to
 atj.to
 atq.to
@@ -19299,7 +19300,6 @@ iup.to
 iuq.to
 iur.to
 iut.to
-iuu.to
 iux.to
 iuy.to
 iuz.to
@@ -19580,6 +19580,7 @@ j2l.to
 j2m.to
 j2n.to
 j2o.to
+j2p.to
 j2q.to
 j2r.to
 j2s.to
@@ -23890,6 +23891,7 @@ okm.to
 okn.to
 okp.to
 okq.to
+okr.to
 oks.to
 okv.to
 okw.to

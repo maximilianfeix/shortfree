@@ -16,7 +16,6 @@ th.cc
 xu.cc
 0-b.cc
 0-d.cc
-0-e.cc
 0-g.cc
 0-h.cc
 0-j.cc
@@ -27,7 +26,6 @@ xu.cc
 0-r.cc
 0-t.cc
 1-5.cc
-1-7.cc
 1-b.cc
 1-f.cc
 1-j.cc
@@ -195,7 +193,6 @@ o1j.cc
 o5z.cc
 o6f.cc
 o9l.cc
-og9.cc
 oie.cc
 oif.cc
 p-7.cc

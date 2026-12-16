@@ -201,6 +201,7 @@ q-3.cc
 q-4.cc
 q-7.cc
 q-8.cc
+q-z.cc
 r-6.cc
 r5o.cc
 s-0.cc

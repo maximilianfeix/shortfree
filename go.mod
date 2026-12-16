@@ -4,7 +4,7 @@ go 1.27.2
 
 require (
 	github.com/miekg/dns v1.1.73
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	golang.org/x/time v0.16.0
 )
 

@@ -28804,7 +28804,6 @@ mu9.so
 mua.so
 mub.so
 muc.so
-mue.so
 muf.so
 muh.so
 mui.so
@@ -35627,7 +35626,6 @@ sd9.so
 sdb.so
 sdd.so
 sde.so
-sdg.so
 sdh.so
 sdj.so
 sdm.so

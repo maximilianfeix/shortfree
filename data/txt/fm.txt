@@ -822,7 +822,6 @@ rj.fm
 rk.fm
 rl.fm
 rn.fm
-rp.fm
 rq.fm
 rv.fm
 rw.fm
@@ -41060,7 +41059,6 @@ vij.fm
 vik.fm
 vil.fm
 vim.fm
-vin.fm
 vio.fm
 viq.fm
 vir.fm

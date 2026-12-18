@@ -31250,7 +31250,6 @@ ov6.so
 ov7.so
 ov8.so
 ov9.so
-ova.so
 ovb.so
 ovc.so
 ovd.so
@@ -35548,7 +35547,6 @@ sa6.so
 sa7.so
 sa8.so
 sa9.so
-saa.so
 sab.so
 sad.so
 saf.so
@@ -38032,7 +38030,6 @@ uf6.so
 uf7.so
 uf8.so
 uf9.so
-ufa.so
 ufb.so
 ufc.so
 ufd.so

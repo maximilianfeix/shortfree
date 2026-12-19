@@ -20869,7 +20869,6 @@ kp6.to
 kp7.to
 kp8.to
 kp9.to
-kpe.to
 kpo.to
 kpu.to
 kpv.to
@@ -26251,7 +26250,6 @@ rd6.to
 rd7.to
 rd8.to
 rd9.to
-rdc.to
 rde.to
 rdi.to
 re0.to

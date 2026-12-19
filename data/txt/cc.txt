@@ -49,7 +49,6 @@ xu.cc
 2-p.cc
 2-q.cc
 2-s.cc
-2-w.cc
 2-x.cc
 2-y.cc
 2-z.cc
@@ -63,7 +62,6 @@ xu.cc
 3-n.cc
 3-o.cc
 3-r.cc
-3-w.cc
 3-y.cc
 4-0.cc
 4-3.cc
@@ -79,7 +77,6 @@ xu.cc
 4-r.cc
 4-t.cc
 4-v.cc
-4-w.cc
 5-3.cc
 5-a.cc
 5-d.cc
@@ -89,7 +86,6 @@ xu.cc
 5-o.cc
 5-r.cc
 5-t.cc
-5-w.cc
 5o3.cc
 6-3.cc
 6-e.cc
@@ -103,7 +99,6 @@ xu.cc
 6-t.cc
 6-u.cc
 6-v.cc
-6-w.cc
 6-y.cc
 6-z.cc
 7-4.cc
@@ -117,7 +112,6 @@ xu.cc
 7-r.cc
 7-s.cc
 7-t.cc
-7-w.cc
 8-0.cc
 8-2.cc
 8-4.cc
@@ -132,7 +126,6 @@ xu.cc
 8-s.cc
 8-t.cc
 8-u.cc
-8-w.cc
 8-y.cc
 8-z.cc
 9-7.cc
@@ -217,7 +210,6 @@ v-2.cc
 v-5.cc
 v-6.cc
 v-9.cc
-w-1.cc
 w-5.cc
 w-7.cc
 w-8.cc

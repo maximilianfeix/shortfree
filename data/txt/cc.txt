@@ -171,7 +171,6 @@ j6o.cc
 k-4.cc
 l-0.cc
 l-7.cc
-l-n.cc
 l7o.cc
 l8o.cc
 m-5.cc
@@ -218,5 +217,4 @@ y-0.cc
 y-1.cc
 y-3.cc
 y-e.cc
-y-u.cc
 z-2.cc

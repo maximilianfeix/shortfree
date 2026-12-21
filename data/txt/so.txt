@@ -17242,7 +17242,6 @@ deq.so
 der.so
 det.so
 deu.so
-dey.so
 dez.so
 df0.so
 df1.so
@@ -22563,7 +22562,6 @@ hri.so
 hrj.so
 hrk.so
 hrl.so
-hrm.so
 hrn.so
 hro.so
 hrp.so

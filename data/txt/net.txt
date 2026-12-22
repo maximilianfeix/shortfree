@@ -128,6 +128,7 @@ ye.net
 0dp.net
 0dq.net
 0dr.net
+0ds.net
 0dv.net
 0e4.net
 0e6.net
@@ -355,6 +356,7 @@ ye.net
 1-p.net
 1-u.net
 12j.net
+13m.net
 14j.net
 14l.net
 14o.net
@@ -664,6 +666,7 @@ ye.net
 36v.net
 37n.net
 37o.net
+37t.net
 38j.net
 39c.net
 39r.net
@@ -1633,7 +1636,6 @@ ye.net
 7e9.net
 7ek.net
 7eq.net
-7er.net
 7eu.net
 7ew.net
 7ey.net
@@ -1829,6 +1831,7 @@ ye.net
 8ab.net
 8aj.net
 8al.net
+8ap.net
 8az.net
 8b0.net
 8b4.net
@@ -2357,6 +2360,7 @@ a5n.net
 a5z.net
 a6b.net
 a6f.net
+a6g.net
 a6o.net
 a6q.net
 a6w.net
@@ -2722,7 +2726,6 @@ h1n.net
 h1o.net
 h1s.net
 h1u.net
-h1y.net
 h3v.net
 h46.net
 h4e.net
@@ -2810,7 +2813,6 @@ i6j.net
 i6l.net
 i6o.net
 i6r.net
-i6s.net
 i6y.net
 i71.net
 i7c.net
@@ -3854,7 +3856,6 @@ uq3.net
 uq5.net
 uq6.net
 ur2.net
-ur7.net
 ut2.net
 ut6.net
 ut7.net

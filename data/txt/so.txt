@@ -26195,7 +26195,6 @@ koe.so
 kof.so
 kog.so
 koh.so
-koi.so
 koj.so
 kok.so
 kon.so

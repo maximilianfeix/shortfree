@@ -1309,7 +1309,6 @@ ye.net
 6ag.net
 6ah.net
 6aj.net
-6ar.net
 6av.net
 6ax.net
 6b0.net
@@ -2438,7 +2437,6 @@ bv0.net
 bw0.net
 bx6.net
 c-0.net
-c0g.net
 c0y.net
 c1g.net
 c1j.net
@@ -2494,12 +2492,14 @@ d6h.net
 d6j.net
 d6l.net
 d6s.net
+d6v.net
 d7g.net
 d7o.net
 d7y.net
 d8h.net
 d8k.net
 d8l.net
+d8v.net
 d9e.net
 d9h.net
 d9j.net
@@ -3343,7 +3343,6 @@ p5e.net
 p5f.net
 p5i.net
 p5l.net
-p5t.net
 p6b.net
 p6e.net
 p6k.net
@@ -3483,7 +3482,6 @@ q8o.net
 q8p.net
 q8r.net
 q8v.net
-q90.net
 q95.net
 q9c.net
 q9d.net
@@ -3927,7 +3925,6 @@ vu5.net
 vw5.net
 vw6.net
 vw7.net
-vx7.net
 vy0.net
 vy3.net
 vy4.net
@@ -3938,7 +3935,6 @@ w-4.net
 w-5.net
 w-6.net
 w-8.net
-w03.net
 w07.net
 w0v.net
 w1a.net
@@ -4219,7 +4215,6 @@ yv0.net
 yv1.net
 yv7.net
 yw2.net
-yw7.net
 yw9.net
 z-5.net
 z-9.net

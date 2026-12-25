@@ -19,7 +19,6 @@ xu.cc
 0-g.cc
 0-h.cc
 0-j.cc
-0-k.cc
 0-l.cc
 0-n.cc
 0-q.cc
@@ -130,6 +129,7 @@ xu.cc
 9-7.cc
 9-a.cc
 9-b.cc
+9-h.cc
 9-l.cc
 9-n.cc
 9-s.cc

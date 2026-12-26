@@ -168,11 +168,11 @@ j-8.cc
 k-4.cc
 l-0.cc
 l-7.cc
+l0d.cc
 m-5.cc
 m-6.cc
 m-8.cc
 m-9.cc
-m-f.cc
 n-0.cc
 n-7.cc
 n-y.cc
@@ -184,7 +184,6 @@ q-3.cc
 q-4.cc
 q-7.cc
 q-8.cc
-q-z.cc
 r-6.cc
 s-0.cc
 s-4.cc

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:22:53Z",
+ "updated": "2026-12-28T03:24:07Z",
  "tlds": {
   "ai": {
    "1": {
@@ -11,13 +11,13 @@
     "valid": 1296
    },
    "3": {
-    "available": 23207,
+    "available": 23205,
     "dropping": 162,
     "valid": 47952
    },
    "4": {
-    "unknown": 36,
-    "free": 1706645,
+    "unknown": 35,
+    "free": 1706591,
     "valid": 1772928
    }
   },
@@ -27,17 +27,17 @@
     "valid": 36
    },
    "2": {
-    "available": 349,
+    "available": 348,
     "dropping": 5,
     "valid": 1296
    },
    "3": {
-    "available": 19125,
-    "dropping": 334,
+    "available": 19118,
+    "dropping": 311,
     "valid": 47952
    },
    "4": {
-    "free": 1673930,
+    "free": 1673798,
     "valid": 1772928
    }
   },
@@ -50,12 +50,12 @@
     "valid": 1296
    },
    "3": {
-    "available": 194,
-    "dropping": 369,
+    "available": 197,
+    "dropping": 374,
     "valid": 47952
    },
    "4": {
-    "free": 1418297,
+    "free": 1417387,
     "valid": 1772928
    }
   },
@@ -68,12 +68,12 @@
     "valid": 1296
    },
    "3": {
-    "available": 24454,
-    "dropping": 225,
+    "available": 24457,
+    "dropping": 224,
     "valid": 47952
    },
    "4": {
-    "free": 1713256,
+    "free": 1713249,
     "valid": 1772928
    }
   },
@@ -89,7 +89,7 @@
     "valid": 47952
    },
    "4": {
-    "free": 660807,
+    "free": 660777,
     "valid": 1772928
    }
   },
@@ -105,7 +105,7 @@
     "valid": 47952
    },
    "4": {
-    "free": 1468739,
+    "free": 1468747,
     "valid": 1772928
    }
   },
@@ -120,12 +120,12 @@
     "valid": 1296
    },
    "3": {
-    "available": 33772,
-    "dropping": 142,
+    "available": 33763,
+    "dropping": 145,
     "valid": 47952
    },
    "4": {
-    "free": 1716131,
+    "free": 1716064,
     "valid": 1772928
    }
   },
@@ -138,7 +138,7 @@
     "valid": 1296
    },
    "3": {
-    "available": 45747,
+    "available": 45750,
     "valid": 47952
    },
    "4": {
@@ -158,11 +158,11 @@
    },
    "3": {
     "available": 47120,
-    "dropping": 40,
+    "dropping": 39,
     "valid": 47952
    },
    "4": {
-    "free": 1772131,
+    "free": 1772132,
     "valid": 1772928
    }
   },
@@ -176,12 +176,12 @@
    },
    "3": {
     "available": 21036,
-    "dropping": 274,
+    "dropping": 271,
     "valid": 47952
    },
    "4": {
-    "unknown": 38,
-    "free": 1694111,
+    "unknown": 37,
+    "free": 1694055,
     "valid": 1772928
    }
   },
@@ -195,13 +195,13 @@
     "valid": 1296
    },
    "3": {
-    "available": 2916,
-    "unverified": 38903,
-    "stale": 9108,
+    "available": 2930,
+    "unverified": 38885,
+    "stale": 9291,
     "valid": 47952
    },
    "4": {
-    "free": 1765808,
+    "free": 1765806,
     "valid": 1772928
    }
   },
@@ -229,12 +229,12 @@
     "valid": 1296
    },
    "3": {
-    "available": 4301,
-    "dropping": 478,
+    "available": 4298,
+    "dropping": 482,
     "valid": 47952
    },
    "4": {
-    "free": 1467708,
+    "free": 1467694,
     "valid": 1772928
    }
   },
@@ -248,15 +248,15 @@
     "valid": 1296
    },
    "3": {
-    "available": 203,
-    "dropping": 324,
-    "unverified": 10103,
-    "stale": 7952,
+    "available": 150,
+    "dropping": 321,
+    "unverified": 10154,
+    "stale": 8024,
     "valid": 47952
    },
    "4": {
     "unknown": 7,
-    "free": 1510149,
+    "free": 1510220,
     "valid": 1772928
    }
   },
@@ -271,15 +271,15 @@
     "valid": 1296
    },
    "3": {
-    "available": 38034,
+    "available": 37374,
     "dropping": 94,
-    "unverified": 4670,
-    "stale": 4670,
+    "unverified": 5306,
+    "stale": 5306,
     "valid": 47952
    },
    "4": {
-    "unknown": 35,
-    "free": 1762241,
+    "unknown": 34,
+    "free": 1762205,
     "valid": 1772928
    }
   },
@@ -291,8 +291,8 @@
     "valid": 1296
    },
    "3": {
-    "available": 45135,
-    "dropping": 43,
+    "available": 45136,
+    "dropping": 40,
     "valid": 47952
    },
    "4": {
@@ -308,12 +308,12 @@
     "valid": 1296
    },
    "3": {
-    "available": 33424,
-    "dropping": 42,
+    "available": 33419,
+    "dropping": 44,
     "valid": 47952
    },
    "4": {
-    "free": 1762780,
+    "free": 1762776,
     "valid": 1772928
    }
   },
@@ -329,15 +329,16 @@
     "valid": 1296
    },
    "3": {
-    "available": 38297,
-    "dropping": 52,
-    "unverified": 5697,
-    "stale": 5697,
+    "available": 38271,
+    "dropping": 50,
+    "unverified": 5717,
+    "stale": 5717,
+    "unknown": 1,
     "valid": 47952
    },
    "4": {
-    "unknown": 21,
-    "free": 1769188,
+    "unknown": 22,
+    "free": 1769186,
     "valid": 1772928
    }
   },
@@ -353,14 +354,14 @@
     "valid": 1296
    },
    "3": {
-    "available": 2615,
-    "dropping": 32,
-    "unverified": 38429,
-    "stale": 7452,
+    "available": 2607,
+    "dropping": 33,
+    "unverified": 38438,
+    "stale": 7625,
     "valid": 47952
    },
    "4": {
-    "free": 1741652,
+    "free": 1741643,
     "valid": 1772928
    }
   },
@@ -375,12 +376,12 @@
     "valid": 1296
    },
    "3": {
-    "available": 7427,
-    "dropping": 2279,
+    "available": 7367,
+    "dropping": 2286,
     "valid": 47952
    },
    "4": {
-    "free": 1507813,
+    "free": 1506040,
     "valid": 1772928
    }
   }
@@ -410,7 +411,7 @@
  "coverage": {
   "ai": {
    "status": "partial",
-   "scanned_at": "2026-12-27T03:22:33Z",
+   "scanned_at": "2026-12-28T03:23:46Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -425,22 +426,22 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 2,
-     "oldest_check": "2026-12-18T03:20:53Z",
-     "median_age_days": 4.5
+     "oldest_check": "2026-12-28T03:23:46Z",
+     "median_age_days": 0
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 23369,
-     "oldest_check": "2026-12-17T03:19:56Z",
+     "rdap_verified": 23367,
+     "oldest_check": "2026-12-18T03:20:53Z",
      "median_age_days": 4
     },
     "4": {
      "valid": 1772928,
      "swept": 1772928,
-     "dns_unknown": 36,
+     "dns_unknown": 35,
      "unscanned": 0,
      "shards": [
       {
@@ -476,8 +477,8 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:59:25Z",
-       "dns_unknown": 1
+       "scanned_at": "2026-12-28T05:58:19Z",
+       "dns_unknown": 0
       },
       {
        "shard": 6,
@@ -491,7 +492,7 @@
   },
   "app": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:34Z",
+   "scanned_at": "2026-12-28T03:23:44Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -500,26 +501,26 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 2,
-     "oldest_check": "2026-12-18T03:21:06Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-28T03:23:44Z",
+     "median_age_days": 0
     },
     "2": {
      "valid": 1296,
      "swept": 1296,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 354,
-     "oldest_check": "2026-12-18T03:21:06Z",
-     "median_age_days": 9
+     "rdap_verified": 353,
+     "oldest_check": "2026-12-20T03:21:17Z",
+     "median_age_days": 0
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 19459,
-     "oldest_check": "2026-12-18T03:21:06Z",
-     "median_age_days": 4
+     "rdap_verified": 19429,
+     "oldest_check": "2026-12-19T03:20:10Z",
+     "median_age_days": 5
     },
     "4": {
      "valid": 1772928,
@@ -560,7 +561,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:06:33Z",
+       "scanned_at": "2026-12-28T04:42:05Z",
        "dns_unknown": 0
       },
       {
@@ -575,7 +576,7 @@
   },
   "cc": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:33Z",
+   "scanned_at": "2026-12-28T03:23:49Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -590,16 +591,16 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 16,
-     "oldest_check": "2026-12-18T03:20:44Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-28T03:23:49Z",
+     "median_age_days": 0
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 563,
-     "oldest_check": "2026-12-18T03:20:44Z",
+     "rdap_verified": 571,
+     "oldest_check": "2026-12-20T03:21:21Z",
      "median_age_days": 0
     },
     "4": {
@@ -641,7 +642,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T03:40:13Z",
+       "scanned_at": "2026-12-28T03:45:06Z",
        "dns_unknown": 0
       },
       {
@@ -656,7 +657,7 @@
   },
   "co": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:45Z",
+   "scanned_at": "2026-12-28T03:23:48Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -671,16 +672,16 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 47,
-     "oldest_check": "2026-12-18T03:20:52Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-28T03:23:48Z",
+     "median_age_days": 0
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 24679,
-     "oldest_check": "2026-12-18T03:20:52Z",
+     "rdap_verified": 24681,
+     "oldest_check": "2026-12-19T03:20:08Z",
      "median_age_days": 7
     },
     "4": {
@@ -722,7 +723,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T04:36:15Z",
+       "scanned_at": "2026-12-28T04:36:13Z",
        "dns_unknown": 0
       },
       {
@@ -737,7 +738,7 @@
   },
   "com": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:37Z",
+   "scanned_at": "2026-12-28T03:24:07Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -758,7 +759,7 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 1,
-     "oldest_check": "2026-12-27T03:22:37Z",
+     "oldest_check": "2026-12-28T03:24:07Z",
      "median_age_days": 0
     },
     "4": {
@@ -800,7 +801,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T03:37:14Z",
+       "scanned_at": "2026-12-28T03:39:20Z",
        "dns_unknown": 0
       },
       {
@@ -815,7 +816,7 @@
   },
   "de": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:35Z",
+   "scanned_at": "2026-12-28T03:23:48Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -836,7 +837,7 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 37,
-     "oldest_check": "2026-12-27T03:22:35Z",
+     "oldest_check": "2026-12-28T03:23:48Z",
      "median_age_days": 0
     },
     "4": {
@@ -878,7 +879,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T03:37:39Z",
+       "scanned_at": "2026-12-28T03:37:43Z",
        "dns_unknown": 0
       },
       {
@@ -893,7 +894,7 @@
   },
   "dev": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:33Z",
+   "scanned_at": "2026-12-28T03:23:46Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -902,8 +903,8 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 25,
-     "oldest_check": "2026-12-18T03:20:44Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-28T03:23:46Z",
+     "median_age_days": 0
     },
     "2": {
      "valid": 1296,
@@ -911,16 +912,16 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 665,
-     "oldest_check": "2026-12-18T03:20:44Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-19T03:20:26Z",
+     "median_age_days": 0
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 33914,
-     "oldest_check": "2026-12-18T03:20:44Z",
+     "rdap_verified": 33908,
+     "oldest_check": "2026-12-19T03:20:26Z",
      "median_age_days": 4
     },
     "4": {
@@ -962,7 +963,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:06:48Z",
+       "scanned_at": "2026-12-28T05:07:05Z",
        "dns_unknown": 0
       },
       {
@@ -977,7 +978,7 @@
   },
   "fm": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:31Z",
+   "scanned_at": "2026-12-28T03:23:51Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -993,15 +994,15 @@
      "unscanned": 0,
      "rdap_verified": 1064,
      "oldest_check": "2026-12-19T03:20:03Z",
-     "median_age_days": 8
+     "median_age_days": 9
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 45747,
-     "oldest_check": "2026-12-14T03:29:43Z",
+     "rdap_verified": 45750,
+     "oldest_check": "2026-12-15T03:27:37Z",
      "median_age_days": 6
     },
     "4": {
@@ -1043,7 +1044,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:07:18Z",
+       "scanned_at": "2026-12-28T05:07:29Z",
        "dns_unknown": 0
       },
       {
@@ -1058,7 +1059,7 @@
   },
   "inc": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:32Z",
+   "scanned_at": "2026-12-28T03:23:48Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -1067,8 +1068,8 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 8,
-     "oldest_check": "2026-12-18T03:20:53Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-28T03:23:48Z",
+     "median_age_days": 0
     },
     "2": {
      "valid": 1296,
@@ -1076,16 +1077,16 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 1144,
-     "oldest_check": "2026-12-18T03:20:53Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-21T03:23:33Z",
+     "median_age_days": 0
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 47160,
-     "oldest_check": "2026-12-13T03:27:29Z",
+     "rdap_verified": 47159,
+     "oldest_check": "2026-12-14T03:29:43Z",
      "median_age_days": 7
     },
     "4": {
@@ -1127,7 +1128,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:07:10Z",
+       "scanned_at": "2026-12-28T05:07:26Z",
        "dns_unknown": 0
       },
       {
@@ -1142,7 +1143,7 @@
   },
   "io": {
    "status": "partial",
-   "scanned_at": "2026-12-27T03:22:53Z",
+   "scanned_at": "2026-12-28T03:23:46Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -1157,22 +1158,22 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 2,
-     "oldest_check": "2026-12-18T03:20:50Z",
-     "median_age_days": 8
+     "oldest_check": "2026-12-20T03:21:20Z",
+     "median_age_days": 4
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 21310,
-     "oldest_check": "2026-12-17T03:19:57Z",
-     "median_age_days": 5
+     "rdap_verified": 21307,
+     "oldest_check": "2026-12-18T03:20:50Z",
+     "median_age_days": 4
     },
     "4": {
      "valid": 1772928,
      "swept": 1772928,
-     "dns_unknown": 38,
+     "dns_unknown": 37,
      "unscanned": 0,
      "shards": [
       {
@@ -1208,8 +1209,8 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:40:40Z",
-       "dns_unknown": 1
+       "scanned_at": "2026-12-28T06:27:47Z",
+       "dns_unknown": 0
       },
       {
        "shard": 6,
@@ -1223,7 +1224,7 @@
   },
   "is": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:36Z",
+   "scanned_at": "2026-12-28T03:23:44Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -1245,10 +1246,10 @@
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 2916,
-     "rdap_pending": 29795,
-     "rdap_stale": 9108,
-     "oldest_check": "2026-12-13T03:27:25Z",
+     "rdap_verified": 2930,
+     "rdap_pending": 29594,
+     "rdap_stale": 9291,
+     "oldest_check": "2026-12-14T03:29:46Z",
      "median_age_days": 7
     },
     "4": {
@@ -1290,7 +1291,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:07:17Z",
+       "scanned_at": "2026-12-28T05:07:22Z",
        "dns_unknown": 0
       },
       {
@@ -1305,7 +1306,7 @@
   },
   "ly": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:44Z",
+   "scanned_at": "2026-12-28T03:23:50Z",
    "min_length": 4,
    "lengths": {
     "1": {
@@ -1365,7 +1366,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T03:34:08Z",
+       "scanned_at": "2026-12-28T03:34:14Z",
        "dns_unknown": 0
       },
       {
@@ -1380,7 +1381,7 @@
   },
   "net": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:34Z",
+   "scanned_at": "2026-12-28T03:23:46Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -1395,17 +1396,17 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 13,
-     "oldest_check": "2026-12-18T03:20:55Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-28T03:23:46Z",
+     "median_age_days": 0
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 4779,
-     "oldest_check": "2026-12-18T03:20:55Z",
-     "median_age_days": 9
+     "rdap_verified": 4780,
+     "oldest_check": "2026-12-19T03:20:06Z",
+     "median_age_days": 0
     },
     "4": {
      "valid": 1772928,
@@ -1446,7 +1447,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T03:41:27Z",
+       "scanned_at": "2026-12-28T04:17:21Z",
        "dns_unknown": 0
       },
       {
@@ -1461,7 +1462,7 @@
   },
   "org": {
    "status": "partial",
-   "scanned_at": "2026-12-27T03:22:35Z",
+   "scanned_at": "2026-12-28T03:23:47Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -1482,10 +1483,10 @@
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 527,
-     "rdap_pending": 2151,
-     "rdap_stale": 7952,
-     "oldest_check": "2026-12-13T03:27:23Z",
+     "rdap_verified": 471,
+     "rdap_pending": 2130,
+     "rdap_stale": 8024,
+     "oldest_check": "2026-12-14T03:29:46Z",
      "median_age_days": 0
     },
     "4": {
@@ -1527,7 +1528,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T04:21:56Z",
+       "scanned_at": "2026-12-28T04:18:37Z",
        "dns_unknown": 0
       },
       {
@@ -1542,7 +1543,7 @@
   },
   "run": {
    "status": "partial",
-   "scanned_at": "2026-12-27T03:22:34Z",
+   "scanned_at": "2026-12-28T03:23:46Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -1551,7 +1552,7 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 2,
-     "oldest_check": "2026-12-27T03:22:34Z",
+     "oldest_check": "2026-12-28T03:23:46Z",
      "median_age_days": 0
     },
     "2": {
@@ -1560,23 +1561,23 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 686,
-     "oldest_check": "2026-12-18T03:20:46Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-20T03:21:20Z",
+     "median_age_days": 0
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 38128,
-     "rdap_stale": 4670,
-     "oldest_check": "2026-12-13T03:27:32Z",
+     "rdap_verified": 37468,
+     "rdap_stale": 5306,
+     "oldest_check": "2026-12-14T03:29:45Z",
      "median_age_days": 7
     },
     "4": {
      "valid": 1772928,
      "swept": 1772928,
-     "dns_unknown": 35,
+     "dns_unknown": 34,
      "unscanned": 0,
      "shards": [
       {
@@ -1612,8 +1613,8 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T06:17:56Z",
-       "dns_unknown": 2
+       "scanned_at": "2026-12-28T05:49:13Z",
+       "dns_unknown": 1
       },
       {
        "shard": 6,
@@ -1627,7 +1628,7 @@
   },
   "so": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:39Z",
+   "scanned_at": "2026-12-28T03:23:45Z",
    "min_length": 3,
    "lengths": {
     "1": {
@@ -1647,8 +1648,8 @@
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 45178,
-     "oldest_check": "2026-12-18T03:21:11Z",
+     "rdap_verified": 45176,
+     "oldest_check": "2026-12-19T03:20:24Z",
      "median_age_days": 4
     },
     "4": {
@@ -1690,7 +1691,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:07:55Z",
+       "scanned_at": "2026-12-28T05:07:30Z",
        "dns_unknown": 0
       },
       {
@@ -1705,7 +1706,7 @@
   },
   "to": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:37Z",
+   "scanned_at": "2026-12-28T03:23:51Z",
    "min_length": 3,
    "lengths": {
     "1": {
@@ -1725,8 +1726,8 @@
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 33466,
-     "oldest_check": "2026-12-18T03:20:47Z",
+     "rdap_verified": 33463,
+     "oldest_check": "2026-12-19T03:20:12Z",
      "median_age_days": 4
     },
     "4": {
@@ -1768,7 +1769,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:06:45Z",
+       "scanned_at": "2026-12-28T04:45:44Z",
        "dns_unknown": 0
       },
       {
@@ -1783,7 +1784,7 @@
   },
   "tools": {
    "status": "partial",
-   "scanned_at": "2026-12-27T03:22:34Z",
+   "scanned_at": "2026-12-28T03:23:47Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -1793,7 +1794,7 @@
      "unscanned": 0,
      "rdap_verified": 13,
      "oldest_check": "2026-12-19T03:20:14Z",
-     "median_age_days": 8
+     "median_age_days": 9
     },
     "2": {
      "valid": 1296,
@@ -1802,22 +1803,22 @@
      "unscanned": 0,
      "rdap_verified": 897,
      "oldest_check": "2026-12-19T03:20:14Z",
-     "median_age_days": 8
+     "median_age_days": 9
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
-     "dns_unknown": 0,
+     "dns_unknown": 1,
      "unscanned": 0,
-     "rdap_verified": 38349,
-     "rdap_stale": 5697,
-     "oldest_check": "2026-12-13T03:27:23Z",
+     "rdap_verified": 38321,
+     "rdap_stale": 5717,
+     "oldest_check": "2026-12-14T03:29:44Z",
      "median_age_days": 7
     },
     "4": {
      "valid": 1772928,
      "swept": 1772928,
-     "dns_unknown": 21,
+     "dns_unknown": 22,
      "unscanned": 0,
      "shards": [
       {
@@ -1853,8 +1854,8 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:53:18Z",
-       "dns_unknown": 0
+       "scanned_at": "2026-12-28T06:23:16Z",
+       "dns_unknown": 1
       },
       {
        "shard": 6,
@@ -1868,7 +1869,7 @@
   },
   "tv": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:32Z",
+   "scanned_at": "2026-12-28T03:23:48Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -1890,10 +1891,10 @@
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 2647,
-     "rdap_pending": 30977,
-     "rdap_stale": 7452,
-     "oldest_check": "2026-12-13T03:27:25Z",
+     "rdap_verified": 2640,
+     "rdap_pending": 30813,
+     "rdap_stale": 7625,
+     "oldest_check": "2026-12-14T03:29:43Z",
      "median_age_days": 7
     },
     "4": {
@@ -1935,7 +1936,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T06:19:15Z",
+       "scanned_at": "2026-12-28T05:34:20Z",
        "dns_unknown": 0
       },
       {
@@ -1950,7 +1951,7 @@
   },
   "xyz": {
    "status": "complete",
-   "scanned_at": "2026-12-27T03:22:34Z",
+   "scanned_at": "2026-12-28T03:23:42Z",
    "min_length": 1,
    "lengths": {
     "1": {
@@ -1959,8 +1960,8 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 10,
-     "oldest_check": "2026-12-18T03:20:50Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-20T03:21:20Z",
+     "median_age_days": 0
     },
     "2": {
      "valid": 1296,
@@ -1968,17 +1969,17 @@
      "dns_unknown": 0,
      "unscanned": 0,
      "rdap_verified": 584,
-     "oldest_check": "2026-12-18T03:20:50Z",
-     "median_age_days": 9
+     "oldest_check": "2026-12-21T03:23:35Z",
+     "median_age_days": 0
     },
     "3": {
      "valid": 47952,
      "swept": 47952,
      "dns_unknown": 0,
      "unscanned": 0,
-     "rdap_verified": 9706,
-     "oldest_check": "2026-12-17T03:20:00Z",
-     "median_age_days": 1
+     "rdap_verified": 9653,
+     "oldest_check": "2026-12-19T03:20:06Z",
+     "median_age_days": 2
     },
     "4": {
      "valid": 1772928,
@@ -2019,7 +2020,7 @@
       {
        "shard": 5,
        "names": 246240,
-       "scanned_at": "2026-12-21T05:07:10Z",
+       "scanned_at": "2026-12-28T05:00:30Z",
        "dns_unknown": 0
       },
       {

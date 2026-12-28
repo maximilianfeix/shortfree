@@ -30877,7 +30877,6 @@ moo.inc
 mop.inc
 moq.inc
 mor.inc
-mos.inc
 mot.inc
 mou.inc
 mov.inc
@@ -41523,6 +41522,7 @@ uvt.inc
 uvu.inc
 uvv.inc
 uvw.inc
+uvx.inc
 uvy.inc
 uvz.inc
 uw0.inc

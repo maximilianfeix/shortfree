@@ -1938,6 +1938,7 @@
 1mp.to
 1mq.to
 1mr.to
+1ms.to
 1mt.to
 1mu.to
 1mv.to
@@ -1961,7 +1962,6 @@
 1nd.to
 1ne.to
 1nf.to
-1ng.to
 1nh.to
 1ni.to
 1nj.to
@@ -1969,7 +1969,6 @@
 1nm.to
 1nn.to
 1no.to
-1np.to
 1nq.to
 1nr.to
 1ns.to
@@ -15980,7 +15979,6 @@ eu7.to
 eu8.to
 eu9.to
 eub.to
-eud.to
 euf.to
 eug.to
 euh.to
@@ -19124,7 +19122,6 @@ imn.to
 imq.to
 imr.to
 imw.to
-imy.to
 in0.to
 in3.to
 in4.to
@@ -20952,7 +20949,6 @@ kvf.to
 kvg.to
 kvi.to
 kvj.to
-kvk.to
 kvo.to
 kvp.to
 kvq.to
@@ -27924,7 +27920,6 @@ tx6.to
 tx7.to
 tx8.to
 tx9.to
-txa.to
 txe.to
 txi.to
 txo.to

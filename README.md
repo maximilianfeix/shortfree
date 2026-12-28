@@ -78,30 +78,30 @@ Binaries for Linux, macOS and Windows are attached to each [release](https://git
 
 <!-- shortfree:start -->
 
-_Last scan: **2026-12-27 03:22 UTC**. Updated automatically by GitHub Actions._
+_Last scan: **2026-12-28 03:24 UTC**. Updated automatically by GitHub Actions._
 
 | TLD | 1 char | 2 chars | 3 chars | 4 chars¹ | dropping² | list |
 |---|--:|--:|--:|--:|--:|---|
-| `.com` | 0 | 0 | 0 | 660,807 | 1 | [txt](data/txt/com.txt) |
-| `.net` | 0 | 13 | 4,301 | 1,467,708 | 478 | [txt](data/txt/net.txt) |
-| `.de` | 0 | 0 | 0 | 1,468,739 | 37 | [txt](data/txt/de.txt) |
-| `.ai` | 0 | 1 | 23,207 | 1,706,645 | 163 | [txt](data/txt/ai.txt) |
-| `.io` | 0 | 2 | 21,036 | 1,694,111 | 274 | [txt](data/txt/io.txt) |
-| `.dev` | 25 | 662 | 33,772 | 1,716,131 | 145 | [txt](data/txt/dev.txt) |
-| `.app` | 2 | 349 | 19,125 | 1,673,930 | 339 | [txt](data/txt/app.txt) |
-| `.tools` | 11 | 890 | 38,297 (+5,697?) | 1,769,188 | 61 | [txt](data/txt/tools.txt) |
-| `.co` | 0 | 47 | 24,454 | 1,713,256 | 225 | [txt](data/txt/co.txt) |
-| `.org` | 0 | 78? | 203 (+10,103?) | 1,510,149 | 324 | [txt](data/txt/org.txt) |
-| `.xyz` | 10 | 577 | 7,427 | 1,507,813 | 2286 | [txt](data/txt/xyz.txt) |
-| `.so` | 0 | 0 | 45,135 | 1,769,261 | 43 | [txt](data/txt/so.txt) |
-| `.to` | 0 | 0 | 33,424 | 1,762,780 | 42 | [txt](data/txt/to.txt) |
-| `.cc` | 0 | 16 | 194 | 1,418,297 | 369 | [txt](data/txt/cc.txt) |
-| `.tv` | 2? | 818? | 2,615 (+38,429?) | 1,741,652 | 32 | [txt](data/txt/tv.txt) |
-| `.fm` | 0 | 1,064 | 45,747 | 1,769,921 | 0 | [txt](data/txt/fm.txt) |
-| `.is` | 0 | 78? | 2,916 (+38,903?) | 1,765,808 | 0 | [txt](data/txt/is.txt) |
+| `.com` | 0 | 0 | 0 | 660,777 | 1 | [txt](data/txt/com.txt) |
+| `.net` | 0 | 13 | 4,298 | 1,467,694 | 482 | [txt](data/txt/net.txt) |
+| `.de` | 0 | 0 | 0 | 1,468,747 | 37 | [txt](data/txt/de.txt) |
+| `.ai` | 0 | 1 | 23,205 | 1,706,591 | 163 | [txt](data/txt/ai.txt) |
+| `.io` | 0 | 2 | 21,036 | 1,694,055 | 271 | [txt](data/txt/io.txt) |
+| `.dev` | 25 | 662 | 33,763 | 1,716,064 | 148 | [txt](data/txt/dev.txt) |
+| `.app` | 2 | 348 | 19,118 | 1,673,798 | 316 | [txt](data/txt/app.txt) |
+| `.tools` | 11 | 890 | 38,271 (+5,717?) | 1,769,186 | 59 | [txt](data/txt/tools.txt) |
+| `.co` | 0 | 47 | 24,457 | 1,713,249 | 224 | [txt](data/txt/co.txt) |
+| `.org` | 0 | 78? | 150 (+10,154?) | 1,510,220 | 321 | [txt](data/txt/org.txt) |
+| `.xyz` | 10 | 577 | 7,367 | 1,506,040 | 2293 | [txt](data/txt/xyz.txt) |
+| `.so` | 0 | 0 | 45,136 | 1,769,261 | 40 | [txt](data/txt/so.txt) |
+| `.to` | 0 | 0 | 33,419 | 1,762,776 | 44 | [txt](data/txt/to.txt) |
+| `.cc` | 0 | 16 | 197 | 1,417,387 | 374 | [txt](data/txt/cc.txt) |
+| `.tv` | 2? | 818? | 2,607 (+38,438?) | 1,741,643 | 33 | [txt](data/txt/tv.txt) |
+| `.fm` | 0 | 1,064 | 45,750 | 1,769,921 | 0 | [txt](data/txt/fm.txt) |
+| `.is` | 0 | 78? | 2,930 (+38,885?) | 1,765,806 | 0 | [txt](data/txt/is.txt) |
 | `.ly` | 0 | 0 | 0 | 1,768,710 | 0 | [txt](data/txt/ly.txt) |
-| `.run` | 0 | 681 | 38,034 (+4,670?) | 1,762,241 | 101 | [txt](data/txt/run.txt) |
-| `.inc` | 8 | 1,142 | 47,120 | 1,772,131 | 42 | [txt](data/txt/inc.txt) |
+| `.run` | 0 | 681 | 37,374 (+5,306?) | 1,762,205 | 101 | [txt](data/txt/run.txt) |
+| `.inc` | 8 | 1,142 | 47,120 | 1,772,132 | 41 | [txt](data/txt/inc.txt) |
 
 ¹ not in the zone (DNS check only, not RDAP-verified). Full lists: [latest data release](../../releases/tag/data).  
 ² registered, but in redemption or pending delete. The RDAP expiration date is not a drop date.  
@@ -112,7 +112,7 @@ Counted names are not registered (RDAP 404). That does not prove a registrar wil
 
 Names the registry reported as registered or dropping that are now not registered (RDAP 404).
 
-`1kv.io` · `27k.io` · `7xr.ai` · `a4x.co` · `bil.to` · `do8.io` · `eae.to` · `jpj.ai` · `jwe.ai` · `mav.to` · `otj.ai` · `qbg.io` · `qhi.co` · `qof.io` · `qwb.io` · `qxg.io` · `riv.ai` · `rjz.io` · `ua3.io` · `vfy.ai` · `w6.app` · `y-t.cc` · `ylt.ai` · `zrp.ai` · `zsz.ai` · `3kt.xyz` · `43x.net` · `5h1.net` · `5px.xyz` · `83n.net`
+`0hr.ai` · `0xw.cc` · `1ms.to` · `22x.ai` · `38a.ai` · `4ot.cc` · `5xw.co` · `70s.io` · `8tv.io` · `91x.io` · `ams.so` · `b4g.io` · `bhq.co` · `bqh.co` · `h2k.io` · `jsr.so` · `n2l.io` · `n2m.io` · `ofq.io` · `ps2.io` · `rc3.io` · `sqw.io` · `tre.so` · `vvd.tv` · `03g.net` · `1jx.app` · `1to.app` · `2cc.app` · `2q6.net` · `4jj.org`
 
 ### Free 1–2 character domains
 
@@ -128,9 +128,9 @@ Names the registry reported as registered or dropping that are now not registere
 
 </details>
 
-<details><summary><b>.app</b> – 351 names</summary>
+<details><summary><b>.app</b> – 350 names</summary>
 
-`g.app` `y.app` `0a.app` `0b.app` `0c.app` `0d.app` `0e.app` `0f.app` `0h.app` `0i.app` `0j.app` `0k.app` `0l.app` `0n.app` `0p.app` `0q.app` `0r.app` `0s.app` `0t.app` `0u.app` `0v.app` `0w.app` `0y.app` `0z.app` `1d.app` `1e.app` `1g.app` `1j.app` `1l.app` `1n.app` `1o.app` `1p.app` `1q.app` `1r.app` `1t.app` `1v.app` `1y.app` `1z.app` `2c.app` `2d.app` `2e.app` `2f.app` `2h.app` `2i.app` `2l.app` `2m.app` `2n.app` `2o.app` `2t.app` `2y.app` `2z.app` `3c.app` `3f.app` `3i.app` `3j.app` `3n.app` `3o.app` `3w.app` `3z.app` `4a.app` `4b.app` `4e.app` `4f.app` `4h.app` `4j.app` `4k.app` `4l.app` `4m.app` `4n.app` `4o.app` `4p.app` `4q.app` `4r.app` `4t.app` `4w.app` `4x.app` `4y.app` `4z.app` `5i.app` `5j.app` `5k.app` `6a.app` `6c.app` `6e.app` `6f.app` `6i.app` `6j.app` `6l.app` `6m.app` `6n.app` `6o.app` `6q.app` `6t.app` `6w.app` `6x.app` `6y.app` `6z.app` `7a.app` `7b.app` `7d.app` `7f.app` `7h.app` `7i.app` `7k.app` `7l.app` `7n.app` `7o.app` `7q.app` `7r.app` `7u.app` `7y.app` `7z.app` `8a.app` `8c.app` `8d.app` `8e.app` `8h.app` `8i.app` `8j.app` `8l.app` `8n.app` `8o.app` `8q.app` `8s.app` `8v.app` `8z.app` `9c.app` `9i.app` `9j.app` `9l.app` `9m.app` `9n.app` `9o.app` `9p.app` `9q.app` `9t.app` `9v.app` `9w.app` `9x.app` `a3.app` `a4.app` `ap.app` `au.app` `bj.app` `bq.app` `c5.app` `c8.app` `cj.app` `d2.app` `dk.app` `dz.app` `e0.app` `e5.app` `e6.app` `e7.app` `ec.app` `ef.app` `eg.app` `eh.app` `em.app` `ep.app` `eu.app` `ew.app` `ey.app` `f0.app` `f2.app` `f6.app` `f7.app` `f9.app` `fe.app` `fk.app` `fs.app` `fu.app` `fv.app` `fw.app` `fy.app` `fz.app` `g3.app` `g4.app` `gb.app` `gi.app` `gk.app` `gq.app` `gu.app` `h0.app` `h7.app` `ha.app` `hm.app` `hn.app` `ho.app` `hx.app` `i4.app` `i5.app` `i6.app` `ib.app` `ic.app` `ie.app` `ih.app` `ij.app` `ik.app` `in.app` `io.app` `is.app` `iv.app` `iy.app` `j0.app` `j4.app` `j6.app` `j9.app` `ja.app` `je.app` `jk.app` `jm.app` `jn.app` `jv.app` `k0.app` `k4.app` `kj.app` `kr.app` `ku.app` `kv.app` `kz.app` `l0.app` `l3.app` `l6.app` `l7.app` `l8.app` `l9.app` `lf.app` `lp.app` `lq.app` `lv.app` `m6.app` `m7.app` `m9.app` `mb.app` `ml.app` `mv.app` `mz.app` `n4.app` `n5.app` `ne.app` `nf.app` `nh.app` `nj.app` `nk.app` `no.app` `nq.app` `o4.app` `o5.app` `o9.app` `ot.app` `ow.app` `oy.app` `p4.app` `p7.app` `p8.app` `pl.app` `pu.app` `pz.app` `q4.app` `q5.app` `q6.app` `qe.app` `qf.app` `qg.app` `qj.app` `qk.app` `qn.app` `qs.app` `qu.app` `qw.app` `qz.app` `r0.app` `r3.app` `r4.app` `r5.app` `r8.app` `rg.app` `rl.app` `rm.app` `rw.app` `rz.app` `s7.app` `sr.app` `su.app` `sv.app` `sx.app` `sz.app` `t5.app` `t7.app` `te.app` `tf.app` `tl.app` `u2.app` `u3.app` `u4.app` `u6.app` `ue.app` `ug.app` `uj.app` `ul.app` `un.app` `uo.app` `uq.app` `uy.app` `uz.app` `v3.app` `v5.app` `vd.app` `ve.app` `w0.app` `w4.app` `w6.app` `w8.app` `wb.app` `wn.app` `wo.app` `wq.app` `wt.app` `wu.app` `wv.app` `x4.app` `x5.app` `xa.app` `xv.app` `xz.app` `y0.app` `y4.app` `y7.app` `ya.app` `yk.app` `ym.app` `yp.app` `yr.app` `yt.app` `yv.app` `z2.app` `z4.app` `z5.app` `z9.app` `zc.app` `zd.app` `ze.app` `zi.app` `zj.app` `zr.app` `zu.app` `zv.app` `zw.app` `zx.app`
+`g.app` `y.app` `0a.app` `0b.app` `0c.app` `0d.app` `0e.app` `0f.app` `0h.app` `0i.app` `0j.app` `0k.app` `0l.app` `0n.app` `0p.app` `0q.app` `0r.app` `0s.app` `0t.app` `0u.app` `0v.app` `0w.app` `0y.app` `0z.app` `1d.app` `1e.app` `1g.app` `1j.app` `1l.app` `1n.app` `1o.app` `1p.app` `1q.app` `1r.app` `1t.app` `1v.app` `1y.app` `1z.app` `2c.app` `2d.app` `2e.app` `2f.app` `2h.app` `2i.app` `2l.app` `2m.app` `2n.app` `2o.app` `2t.app` `2y.app` `2z.app` `3c.app` `3f.app` `3i.app` `3j.app` `3n.app` `3o.app` `3w.app` `3z.app` `4a.app` `4b.app` `4e.app` `4f.app` `4h.app` `4j.app` `4k.app` `4l.app` `4m.app` `4n.app` `4o.app` `4p.app` `4q.app` `4r.app` `4t.app` `4w.app` `4x.app` `4y.app` `4z.app` `5i.app` `5j.app` `5k.app` `6a.app` `6c.app` `6e.app` `6f.app` `6i.app` `6j.app` `6l.app` `6m.app` `6n.app` `6o.app` `6q.app` `6t.app` `6w.app` `6x.app` `6y.app` `6z.app` `7a.app` `7b.app` `7d.app` `7f.app` `7h.app` `7i.app` `7k.app` `7l.app` `7n.app` `7o.app` `7q.app` `7r.app` `7y.app` `7z.app` `8a.app` `8c.app` `8d.app` `8e.app` `8h.app` `8i.app` `8j.app` `8l.app` `8n.app` `8o.app` `8q.app` `8s.app` `8v.app` `8z.app` `9c.app` `9i.app` `9j.app` `9l.app` `9m.app` `9n.app` `9o.app` `9p.app` `9q.app` `9t.app` `9v.app` `9w.app` `9x.app` `a3.app` `a4.app` `ap.app` `au.app` `bj.app` `bq.app` `c5.app` `c8.app` `cj.app` `d2.app` `dk.app` `dz.app` `e0.app` `e5.app` `e6.app` `e7.app` `ec.app` `ef.app` `eg.app` `eh.app` `em.app` `ep.app` `eu.app` `ew.app` `ey.app` `f0.app` `f2.app` `f6.app` `f7.app` `f9.app` `fe.app` `fk.app` `fs.app` `fu.app` `fv.app` `fw.app` `fy.app` `fz.app` `g3.app` `g4.app` `gb.app` `gi.app` `gk.app` `gq.app` `gu.app` `h0.app` `h7.app` `ha.app` `hm.app` `hn.app` `ho.app` `hx.app` `i4.app` `i5.app` `i6.app` `ib.app` `ic.app` `ie.app` `ih.app` `ij.app` `ik.app` `in.app` `io.app` `is.app` `iv.app` `iy.app` `j0.app` `j4.app` `j6.app` `j9.app` `ja.app` `je.app` `jk.app` `jm.app` `jn.app` `jv.app` `k0.app` `k4.app` `kj.app` `kr.app` `ku.app` `kv.app` `kz.app` `l0.app` `l3.app` `l6.app` `l7.app` `l8.app` `l9.app` `lf.app` `lp.app` `lq.app` `lv.app` `m6.app` `m7.app` `m9.app` `mb.app` `ml.app` `mv.app` `mz.app` `n4.app` `n5.app` `ne.app` `nf.app` `nh.app` `nj.app` `nk.app` `no.app` `nq.app` `o4.app` `o5.app` `o9.app` `ot.app` `ow.app` `oy.app` `p4.app` `p7.app` `p8.app` `pl.app` `pu.app` `pz.app` `q4.app` `q5.app` `q6.app` `qe.app` `qf.app` `qg.app` `qj.app` `qk.app` `qn.app` `qs.app` `qu.app` `qw.app` `qz.app` `r0.app` `r3.app` `r4.app` `r5.app` `r8.app` `rg.app` `rl.app` `rm.app` `rw.app` `rz.app` `s7.app` `sr.app` `su.app` `sv.app` `sx.app` `sz.app` `t5.app` `t7.app` `te.app` `tf.app` `tl.app` `u2.app` `u3.app` `u4.app` `u6.app` `ue.app` `ug.app` `uj.app` `ul.app` `un.app` `uo.app` `uq.app` `uy.app` `uz.app` `v3.app` `v5.app` `vd.app` `ve.app` `w0.app` `w4.app` `w6.app` `w8.app` `wb.app` `wn.app` `wo.app` `wq.app` `wt.app` `wu.app` `wv.app` `x4.app` `x5.app` `xa.app` `xv.app` `xz.app` `y0.app` `y4.app` `y7.app` `ya.app` `yk.app` `ym.app` `yp.app` `yr.app` `yt.app` `yv.app` `z2.app` `z4.app` `z5.app` `z9.app` `zc.app` `zd.app` `ze.app` `zi.app` `zj.app` `zr.app` `zu.app` `zv.app` `zw.app` `zx.app`
 
 </details>
 

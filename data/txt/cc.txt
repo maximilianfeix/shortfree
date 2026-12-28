@@ -24,6 +24,7 @@ xu.cc
 0-q.cc
 0-r.cc
 0-t.cc
+0xw.cc
 1-5.cc
 1-b.cc
 1-f.cc
@@ -76,6 +77,7 @@ xu.cc
 4-r.cc
 4-t.cc
 4-v.cc
+4ot.cc
 5-3.cc
 5-a.cc
 5-d.cc
@@ -178,6 +180,7 @@ n-7.cc
 n-y.cc
 oie.cc
 oif.cc
+ox9.cc
 p-7.cc
 q-2.cc
 q-3.cc

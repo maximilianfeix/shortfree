@@ -19063,7 +19063,6 @@ ik2.to
 ik3.to
 ik4.to
 ik5.to
-ik6.to
 ik7.to
 ik8.to
 ik9.to
@@ -26684,9 +26683,9 @@ s2j.to
 s2l.to
 s2m.to
 s2n.to
+s2p.to
 s2q.to
 s2r.to
-s2s.to
 s2t.to
 s2v.to
 s2w.to
@@ -27811,6 +27810,7 @@ tpe.to
 tpi.to
 tpj.to
 tpr.to
+tpz.to
 tq0.to
 tq1.to
 tq2.to
@@ -28912,6 +28912,7 @@ uv6.to
 uv7.to
 uv8.to
 uv9.to
+uva.to
 uvb.to
 uvc.to
 uve.to

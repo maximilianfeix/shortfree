@@ -80,6 +80,7 @@ ye.net
 08r.net
 08s.net
 08t.net
+08u.net
 08x.net
 08y.net
 09a.net
@@ -514,7 +515,6 @@ ye.net
 2ap.net
 2aq.net
 2ay.net
-2b0.net
 2b5.net
 2b8.net
 2b9.net
@@ -1825,10 +1825,10 @@ ye.net
 84v.net
 84w.net
 85j.net
+85q.net
 87c.net
 87i.net
 8a6.net
-8ab.net
 8aj.net
 8al.net
 8ap.net
@@ -2508,7 +2508,6 @@ d9k.net
 d9u.net
 d9w.net
 dh6.net
-do0.net
 dt7.net
 dv7.net
 dy0.net
@@ -2527,7 +2526,6 @@ e1y.net
 e3b.net
 e4o.net
 e5a.net
-e5d.net
 e5m.net
 e5p.net
 e5t.net
@@ -3321,6 +3319,7 @@ oy7.net
 oy8.net
 oz4.net
 oz5.net
+p-8.net
 p04.net
 p05.net
 p06.net
@@ -3732,6 +3731,7 @@ ty0.net
 u-0.net
 u-5.net
 u-7.net
+u08.net
 u0a.net
 u0g.net
 u0h.net
@@ -4089,7 +4089,6 @@ xo5.net
 xq7.net
 xu3.net
 xv5.net
-xw0.net
 xw2.net
 xw4.net
 xz4.net
@@ -4189,6 +4188,7 @@ y9q.net
 y9v.net
 y9w.net
 y9z.net
+ya4.net
 ya9.net
 yd7.net
 yf1.net
@@ -4291,6 +4291,7 @@ z9l.net
 z9q.net
 z9u.net
 z9w.net
+z9y.net
 za2.net
 zb6.net
 zc6.net

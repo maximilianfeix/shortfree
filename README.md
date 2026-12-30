@@ -78,30 +78,30 @@ Binaries for Linux, macOS and Windows are attached to each [release](https://git
 
 <!-- shortfree:start -->
 
-_Last scan: **2026-12-29 03:28 UTC**. Updated automatically by GitHub Actions._
+_Last scan: **2026-12-30 03:22 UTC**. Updated automatically by GitHub Actions._
 
 | TLD | 1 char | 2 chars | 3 chars | 4 chars¹ | dropping² | list |
 |---|--:|--:|--:|--:|--:|---|
-| `.com` | 0 | 0 | 0 | 660,742 | 1 | [txt](data/txt/com.txt) |
-| `.net` | 0 | 13 | 4,304 | 1,467,734 | 486 | [txt](data/txt/net.txt) |
-| `.de` | 0 | 0 | 0 | 1,469,609 | 40 | [txt](data/txt/de.txt) |
-| `.ai` | 0 | 1 | 23,198 | 1,706,503 | 163 | [txt](data/txt/ai.txt) |
-| `.io` | 0 | 2 | 21,032 | 1,694,010 | 271 | [txt](data/txt/io.txt) |
-| `.dev` | 25 | 662 | 33,750 | 1,716,018 | 149 | [txt](data/txt/dev.txt) |
-| `.app` | 2 | 348 | 19,091 | 1,673,707 | 314 | [txt](data/txt/app.txt) |
-| `.tools` | 11 | 889 | 34,970 (+9,015?) | 1,769,186 | 63 | [txt](data/txt/tools.txt) |
-| `.co` | 0 | 47 | 24,459 | 1,713,258 | 225 | [txt](data/txt/co.txt) |
-| `.org` | 0 | 78? | 136 (+10,165?) | 1,510,130 | 320 | [txt](data/txt/org.txt) |
-| `.xyz` | 10 | 577 | 7,327 (+9?) | 1,505,984 | 2292 | [txt](data/txt/xyz.txt) |
-| `.so` | 0 | 0 | 45,135 | 1,769,261 | 40 | [txt](data/txt/so.txt) |
-| `.to` | 0 | 0 | 33,420 | 1,762,772 | 43 | [txt](data/txt/to.txt) |
-| `.cc` | 0 | 16 | 197 | 1,416,360 | 370 | [txt](data/txt/cc.txt) |
-| `.tv` | 2? | 818? | 2,420 (+38,624?) | 1,741,626 | 35 | [txt](data/txt/tv.txt) |
-| `.fm` | 0 | 1,064 | 45,751 | 1,769,920 | 0 | [txt](data/txt/fm.txt) |
-| `.is` | 0 | 78? | 2,746 (+39,068?) | 1,765,801 | 0 | [txt](data/txt/is.txt) |
-| `.ly` | 0 | 0 | 0 | 1,768,707 | 0 | [txt](data/txt/ly.txt) |
-| `.run` | 0 | 681 | 34,793 (+7,870?) | 1,762,169 | 104 | [txt](data/txt/run.txt) |
-| `.inc` | 8 | 1,142 | 44,050 (+3,069?) | 1,772,133 | 41 | [txt](data/txt/inc.txt) |
+| `.com` | 0 | 0 | 0 | 660,438 | 2 | [txt](data/txt/com.txt) |
+| `.net` | 0 | 13 | 4,305 | 1,467,718 | 488 | [txt](data/txt/net.txt) |
+| `.de` | 0 | 0 | 0 | 1,470,192 | 39 | [txt](data/txt/de.txt) |
+| `.ai` | 0 | 1 | 23,195 | 1,706,364 | 163 | [txt](data/txt/ai.txt) |
+| `.io` | 0 | 2 | 21,030 | 1,694,022 | 272 | [txt](data/txt/io.txt) |
+| `.dev` | 25 | 662 | 33,741 | 1,715,970 | 151 | [txt](data/txt/dev.txt) |
+| `.app` | 2 | 348 | 19,073 | 1,673,554 | 321 | [txt](data/txt/app.txt) |
+| `.tools` | 11 | 889 | 34,725 (+9,257?) | 1,769,181 | 64 | [txt](data/txt/tools.txt) |
+| `.co` | 0 | 47 | 24,460 | 1,713,249 | 225 | [txt](data/txt/co.txt) |
+| `.org` | 0 | 78? | 131 (+10,160?) | 1,510,066 | 321 | [txt](data/txt/org.txt) |
+| `.xyz` | 10 | 577 | 7,293 (+21?) | 1,505,877 | 2290 | [txt](data/txt/xyz.txt) |
+| `.so` | 0 | 0 | 45,133 | 1,769,261 | 39 | [txt](data/txt/so.txt) |
+| `.to` | 0 | 0 | 33,416 | 1,762,776 | 44 | [txt](data/txt/to.txt) |
+| `.cc` | 0 | 16 | 197 | 1,415,537 | 372 | [txt](data/txt/cc.txt) |
+| `.tv` | 2? | 818? | 2,328 (+38,716?) | 1,741,606 | 36 | [txt](data/txt/tv.txt) |
+| `.fm` | 0 | 1,064 | 45,746 | 1,769,918 | 0 | [txt](data/txt/fm.txt) |
+| `.is` | 0 | 77? | 2,745 (+39,066?) | 1,765,799 | 0 | [txt](data/txt/is.txt) |
+| `.ly` | 0 | 0 | 0 | 1,768,705 | 0 | [txt](data/txt/ly.txt) |
+| `.run` | 0 | 681 | 34,784 (+7,867?) | 1,762,150 | 95 | [txt](data/txt/run.txt) |
+| `.inc` | 8 | 1,142 | 44,063 (+3,057?) | 1,772,133 | 40 | [txt](data/txt/inc.txt) |
 
 ¹ not in the zone (DNS check only, not RDAP-verified). Full lists: [latest data release](../../releases/tag/data).  
 ² registered, but in redemption or pending delete. The RDAP expiration date is not a drop date.  
@@ -112,7 +112,7 @@ Counted names are not registered (RDAP 404). That does not prove a registrar wil
 
 Names the registry reported as registered or dropping that are now not registered (RDAP 404).
 
-`1ps.ai` · `2ll.io` · `7qk.io` · `fik.tv` · `m9y.co` · `noe.so` · `p-v.cc` · `s2p.to` · `t7m.co` · `tpz.to` · `ugy.io` · `uva.to` · `vi8.io` · `vyg.io` · `07w.net` · `0bo.org` · `1ll.app` · `55k.org` · `60z.net` · `a4a.run` · `a9m.dev` · `b4q.org` · `br9.run` · `el3.dev` · `f87.org` · `fa4.app` · `fa4.dev` · `g02.app` · `hi9.dev` · `l15.dev`
+`3rg.io` · `c0c.ai` · `chv.to` · `clu.ai` · `dxh.ai` · `e2a.io` · `fbj.co` · `hfc.io` · `lyx.so` · `pc4.io` · `ztw.co` · `08u.net` · `668.inc` · `85q.net` · `a5l.org` · `auv.run` · `b2y.app` · `c5i.dev` · `dy1.run` · `dy2.run` · `dy3.run` · `dy4.run` · `dy5.run` · `dy6.run` · `dy7.run` · `dy8.run` · `dy9.run` · `i-a.dev` · `l1t.app` · `mvt.dev`
 
 ### Free 1–2 character domains
 

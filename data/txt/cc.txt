@@ -181,6 +181,7 @@ n-y.cc
 oie.cc
 oif.cc
 p-7.cc
+p-8.cc
 p-v.cc
 q-2.cc
 q-3.cc
@@ -188,7 +189,6 @@ q-4.cc
 q-7.cc
 q-8.cc
 r-6.cc
-s-0.cc
 s-4.cc
 s-5.cc
 s-8.cc

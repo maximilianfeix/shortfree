@@ -18338,7 +18338,6 @@ hu8.to
 hu9.to
 huc.to
 huf.to
-hui.to
 huq.to
 huv.to
 hux.to
@@ -29649,6 +29648,7 @@ vi6.to
 vi7.to
 vi8.to
 vi9.to
+via.to
 vih.to
 viy.to
 vj0.to

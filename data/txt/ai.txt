@@ -30,7 +30,6 @@ mq.ai
 0-y.ai
 0-z.ai
 00c.ai
-00d.ai
 00e.ai
 00f.ai
 00g.ai
@@ -10792,6 +10791,7 @@ ajd.ai
 ajt.ai
 ak0.ai
 ak1.ai
+ak2.ai
 ak3.ai
 ak4.ai
 ak5.ai
@@ -12108,6 +12108,7 @@ dm0.ai
 dm3.ai
 dm6.ai
 dm9.ai
+dmy.ai
 dn0.ai
 dn1.ai
 dn2.ai
@@ -18307,7 +18308,6 @@ qb2.ai
 qb3.ai
 qb4.ai
 qb6.ai
-qb7.ai
 qb8.ai
 qb9.ai
 qc0.ai

@@ -10586,6 +10586,7 @@
 8-x.so
 8-y.so
 8-z.so
+800.so
 801.so
 802.so
 803.so
@@ -36991,7 +36992,6 @@ tl8.so
 tl9.so
 tlb.so
 tlc.so
-tld.so
 tle.so
 tlf.so
 tlg.so

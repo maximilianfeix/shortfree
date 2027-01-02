@@ -1,5 +1,4 @@
 0bo.org
-0hh.org
 0vi.org
 0zz.org
 1a9.org
@@ -47,6 +46,7 @@ dj8.org
 ec5.org
 f87.org
 f8u.org
+hg0.org
 i-7.org
 i3q.org
 j5f.org
@@ -55,6 +55,7 @@ jj9.org
 k0c.org
 ls3.org
 m5f.org
+mm9.org
 mp8.org
 n0d.org
 oo3.org
@@ -133,7 +134,6 @@ q1t.org
 q1u.org
 q1y.org
 q26.org
-q27.org
 q29.org
 q2h.org
 q2j.org
@@ -144,6 +144,7 @@ q2y.org
 q2z.org
 q37.org
 q8u.org
+s0f.org
 s7x.org
 t1s.org
 u01.org
